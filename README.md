@@ -1,5 +1,7 @@
 # Two Sum em C — ciclo de TDD
 
+[![C TDD](https://github.com/emanuelHenrique-br/Two-Sum/actions/workflows/ci.yml/badge.svg)](https://github.com/emanuelHenrique-br/Two-Sum/actions/workflows/ci.yml)
+
 Exercício de desenvolvimento orientado a testes usando o problema **Two Sum**: encontrar dois índices diferentes cujos valores somem o alvo informado.
 
 ```text
@@ -35,6 +37,8 @@ python scripts/verify.py
 ```
 
 A verificação só passa se Red falhar e Green/Refactor passarem. Para usar Clang, defina a variável de ambiente `CC=clang` antes de executar.
+
+O GitHub Actions repete essa verificação com GCC e Clang em pushes e pull requests.
 
 ## Casos cobertos na versão final
 
